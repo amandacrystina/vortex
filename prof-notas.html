@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vortex — Lançar Notas</title>
+  <link rel="icon" href="img/faviconroxo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="professor.css">
+</head>
+<body>
+
+<header class="nav-bar">
+  <img class="logo" src="img/LogoVortex.png" alt="Vortex">
+  <div class="user-info">
+    <img src="img/proficon.webp" alt="Professor">
+    <div>
+      <div class="name">Prof. Carlos</div>
+      <span class="badge-professor">Professor</span>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+    <h1>Lançar Notas</h1>
+    <p>Registre avaliações e acompanhe o desempenho dos alunos.</p>
+  </div>
+  <div class="stats-row">
+    <div class="stat-pill"><div class="num">38</div><div class="label">Alunos</div></div>
+    <div class="stat-pill"><div class="num">3</div><div class="label">Turmas</div></div>
+    <div class="stat-pill"><div class="num">7.4</div><div class="label">Média geral</div></div>
+  </div>
+</div>
+
+<div class="tabs-wrapper">
+  <div class="tab-nav">
+    <a href="prof-aulas.html"   class="tab-btn"><span class="icon">📚</span> Administração de Aulas</a>
+    <a href="prof-notas.html"   class="tab-btn active"><span class="icon">📝</span> Lançar Notas</a>
+    <a href="prof-duvidas.html" class="tab-btn"><span class="icon">💬</span> Dúvidas dos Alunos <span class="badge-count">7</span></a>
+  </div>
+
+  <div class="page-content">
+    <div class="notas-layout">
+
+      <!-- Turmas -->
+      <div class="card" style="align-self:start;">
+        <div class="card-title">Turmas</div>
+        <div class="turma-list">
+          <div class="turma-item selected">
+            Matemática — Turma A
+            <div class="turma-meta">14 alunos &nbsp;·&nbsp; 2026</div>
+          </div>
+          <div class="turma-item">
+            Matemática — Turma B
+            <div class="turma-meta">12 alunos &nbsp;·&nbsp; 2026</div>
+          </div>
+          <div class="turma-item">
+            Física — Turma A
+            <div class="turma-meta">12 alunos &nbsp;·&nbsp; 2026</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabela de notas -->
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+          <div class="card-title" style="margin-bottom:0">Matemática — Turma A</div>
+          <select style="background:rgba(255,255,255,0.06); border:1px solid var(--glass-border); border-radius:8px; padding:6px 12px; color:var(--text-main); font-size:0.82rem; outline:none;">
+            <option>Avaliação 1</option>
+            <option>Avaliação 2</option>
+            <option>Trabalho Final</option>
+          </select>
+        </div>
+
+        <div class="notas-table-wrap">
+          <table class="notas-table">
+            <thead>
+              <tr>
+                <th>Aluno</th>
+                <th>Prova 1</th>
+                <th>Prova 2</th>
+                <th>Trabalho</th>
+                <th>Média</th>
+                <th>Situação</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="aluno-avatar">AN</span>Ana Lima</td>
+                <td><input class="nota-input" value="8.5"></td>
+                <td><input class="nota-input" value="9.0"></td>
+                <td><input class="nota-input" value="9.5"></td>
+                <td><span class="media-badge media-ok">9.0</span></td>
+                <td><span style="color:var(--success);font-size:0.82rem;">✔ Aprovado</span></td>
+              </tr>
+              <tr>
+                <td><span class="aluno-avatar">BM</span>Bruno Melo</td>
+                <td><input class="nota-input" value="6.0"></td>
+                <td><input class="nota-input" value="5.5"></td>
+                <td><input class="nota-input" value="7.0"></td>
+                <td><span class="media-badge media-att">6.2</span></td>
+                <td><span style="color:var(--warning);font-size:0.82rem;">⚠ Atenção</span></td>
+              </tr>
+              <tr>
+                <td><span class="aluno-avatar">CS</span>Clara Silva</td>
+                <td><input class="nota-input" value="9.0"></td>
+                <td><input class="nota-input" value="9.5"></td>
+                <td><input class="nota-input" value="10"></td>
+                <td><span class="media-badge media-ok">9.5</span></td>
+                <td><span style="color:var(--success);font-size:0.82rem;">✔ Aprovado</span></td>
+              </tr>
+              <tr>
+                <td><span class="aluno-avatar">DF</span>Diego Ferr.</td>
+                <td><input class="nota-input" value="4.0"></td>
+                <td><input class="nota-input" value="3.5"></td>
+                <td><input class="nota-input" value="5.0"></td>
+                <td><span class="media-badge media-rep">4.2</span></td>
+                <td><span style="color:var(--danger);font-size:0.82rem;">✖ Reprovado</span></td>
+              </tr>
+              <tr>
+                <td><span class="aluno-avatar">EO</span>Emília Obs.</td>
+                <td><input class="nota-input" value="7.5"></td>
+                <td><input class="nota-input" value="8.0"></td>
+                <td><input class="nota-input" value="8.5"></td>
+                <td><span class="media-badge media-ok">8.0</span></td>
+                <td><span style="color:var(--success);font-size:0.82rem;">✔ Aprovado</span></td>
+              </tr>
+              <tr>
+                <td><span class="aluno-avatar">FC</span>Felipe C.</td>
+                <td><input class="nota-input" value="5.0"></td>
+                <td><input class="nota-input" value="6.5"></td>
+                <td><input class="nota-input" value="6.0"></td>
+                <td><span class="media-badge media-att">5.8</span></td>
+                <td><span style="color:var(--warning);font-size:0.82rem;">⚠ Atenção</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="save-bar">
+          <span>💡 Alterações são salvas automaticamente</span>
+          <button class="btn btn-primary">💾 Salvar Notas</button>
+        </div>
+      </div>
+
+    </div><!-- /notas-layout -->
+  </div><!-- /page-content -->
+</div><!-- /tabs-wrapper -->
+
+</body>
+</html>

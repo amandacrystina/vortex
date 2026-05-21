@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vortex — Dúvidas dos Alunos</title>
+  <link rel="icon" href="img/faviconroxo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="professor.css">
+</head>
+<body>
+
+<header class="nav-bar">
+  <img class="logo" src="img/LogoVortex.png" alt="Vortex">
+
+  <div class="user-info">
+    <img src="img/proficon.webp" alt="Professor">
+    <div>
+      <div class="name">Prof. Carlos</div>
+      <span class="badge-professor">Professor</span>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+    <h1>Dúvidas dos Alunos</h1>
+    <p>Responda perguntas e marque dúvidas como resolvidas.</p>
+  </div>
+  <div class="stats-row">
+    <div class="stat-pill"><div class="num">7</div><div class="label">Abertas</div></div>
+    <div class="stat-pill"><div class="num">4</div><div class="label">Novas</div></div>
+    <div class="stat-pill"><div class="num">23</div><div class="label">Resolvidas</div></div>
+  </div>
+</div>
+
+<div class="tabs-wrapper">
+  <div class="tab-nav">
+    <a href="prof-aulas.html"   class="tab-btn"><span class="icon">📚</span> Administração de Aulas</a>
+    <a href="prof-notas.html"   class="tab-btn"><span class="icon">📝</span> Lançar Notas</a>
+    <a href="prof-duvidas.html" class="tab-btn active"><span class="icon">💬</span> Dúvidas dos Alunos <span class="badge-count">7</span></a>
+  </div>
+
+  <div class="page-content">
+    <div class="duvidas-layout">
+
+      <!-- Lista de dúvidas -->
+      <div class="card" style="align-self:start;">
+        <div class="card-title">Dúvidas Abertas</div>
+        <div class="duvida-list">
+
+          <div class="duvida-card selected" onclick="selectDuvida(this, 'ana')">
+            <div class="dc-header">
+              <span class="dot-novo"></span>
+              <span class="dc-aluno">Ana Lima</span>
+              <span class="dc-materia">Matemática</span>
+            </div>
+            <div class="dc-preview">Professor, não entendi como se aplica o discriminante quando Δ &lt; 0. O que acontece nesse caso?</div>
+            <div class="dc-time">Há 10 minutos</div>
+          </div>
+
+          <div class="duvida-card" onclick="selectDuvida(this, 'bruno')">
+            <div class="dc-header">
+              <span class="dot-novo"></span>
+              <span class="dc-aluno">Bruno Melo</span>
+              <span class="dc-materia">Matemática</span>
+            </div>
+            <div class="dc-preview">Qual a diferença entre raiz real e raiz complexa? Isso cai na prova?</div>
+            <div class="dc-time">Há 25 minutos</div>
+          </div>
+
+          <div class="duvida-card" onclick="selectDuvida(this, 'diego')">
+            <div class="dc-header">
+              <span class="dc-aluno">Diego Ferreira</span>
+              <span class="dc-materia">Matemática</span>
+            </div>
+            <div class="dc-preview">No exercício 3 da lista, o resultado deu negativo mas a questão pede módulo. Ficou errado mesmo?</div>
+            <div class="dc-time">Há 1 hora</div>
+          </div>
+
+          <div class="duvida-card" onclick="selectDuvida(this, 'clara')">
+            <div class="dc-header">
+              <span class="dot-novo"></span>
+              <span class="dc-aluno">Clara Silva</span>
+              <span class="dc-materia">Física</span>
+            </div>
+            <div class="dc-preview">Professor, posso usar a 2ª Lei de Newton para sistemas com atrito e aceleração variável?</div>
+            <div class="dc-time">Há 2 horas</div>
+          </div>
+
+          <div class="duvida-card" onclick="selectDuvida(this, 'emilia')">
+            <div class="dc-header">
+              <span class="dc-aluno">Emília Obs.</span>
+              <span class="dc-materia">Matemática</span>
+            </div>
+            <div class="dc-preview">Preciso de mais material sobre equações biquadradas. Tem alguma lista extra?</div>
+            <div class="dc-time">Há 3 horas</div>
+          </div>
+
+          <div class="duvida-card" onclick="selectDuvida(this, 'felipe')">
+            <div class="dc-header">
+              <span class="dot-novo"></span>
+              <span class="dc-aluno">Felipe C.</span>
+              <span class="dc-materia">Matemática</span>
+            </div>
+            <div class="dc-preview">Como faço quando os dois valores de x são iguais? É raiz dupla?</div>
+            <div class="dc-time">Há 4 horas</div>
+          </div>
+
+          <div class="duvida-card" onclick="selectDuvida(this, 'mariana')">
+            <div class="dc-header">
+              <span class="dc-aluno">Mariana T.</span>
+              <span class="dc-materia">Física</span>
+            </div>
+            <div class="dc-preview">A fórmula da velocidade escalar também vale para MUV ou só para MU?</div>
+            <div class="dc-time">Há 6 horas</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Painel de chat -->
+      <div class="card chat-panel">
+        <div class="chat-header">
+          <div class="aluno-avatar" style="width:40px;height:40px;font-size:0.9rem;" id="chat-avatar">AN</div>
+          <div>
+            <div class="ch-name" id="chat-nome">Ana Lima</div>
+            <div class="ch-sub" id="chat-sub">Matemática — Turma A &nbsp;·&nbsp; Dúvida sobre Δ &lt; 0</div>
+          </div>
+          <button class="btn btn-outline btn-sm" style="margin-left:auto;" onclick="marcarResolvida()">Marcar resolvida ✔</button>
+        </div>
+
+        <div class="chat-messages" id="chat-msgs">
+          <div class="msg msg-aluno">
+            Professor, não entendi como se aplica o discriminante quando Δ &lt; 0. O que acontece nesse caso? Vi na aula mas fiquei com dúvida.
+            <div class="msg-meta">Ana Lima &nbsp;·&nbsp; 10:42</div>
+          </div>
+          <div class="msg msg-prof">
+            Boa pergunta, Ana! Quando Δ &lt; 0, a equação não possui raízes reais. Isso significa que a parábola não cruza o eixo X. Nesse caso, dizemos que as raízes são complexas (ou imaginárias).
+            <div class="msg-meta">Prof. Carlos &nbsp;·&nbsp; 10:45</div>
+          </div>
+          <div class="msg msg-aluno">
+            Ah entendi! Mas isso cai na nossa prova ou só preciso saber que não tem solução real?
+            <div class="msg-meta">Ana Lima &nbsp;·&nbsp; 10:47</div>
+          </div>
+        </div>
+
+        <div class="chat-input-bar">
+          <textarea id="resp-input" placeholder="Digite sua resposta..." rows="1"
+            oninput="this.style.height='auto'; this.style.height=this.scrollHeight+'px'"
+            onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();enviarResposta();}"></textarea>
+          <button class="send-btn" onclick="enviarResposta()">➤</button>
+        </div>
+      </div>
+
+    </div><!-- /duvidas-layout -->
+  </div><!-- /page-content -->
+</div><!-- /tabs-wrapper -->
+
+<script>
+  const conversas = {
+    ana:     { nome: 'Ana Lima',       ini: 'AN', sub: 'Matemática — Turma A · Dúvida sobre Δ < 0',         msgs: [
+      { tipo:'aluno', txt:'Professor, não entendi como se aplica o discriminante quando Δ < 0. O que acontece nesse caso? Vi na aula mas fiquei com dúvida.', hora:'10:42', autor:'Ana Lima' },
+      { tipo:'prof',  txt:'Boa pergunta, Ana! Quando Δ < 0, a equação não possui raízes reais. Isso significa que a parábola não cruza o eixo X. Nesse caso, dizemos que as raízes são complexas (ou imaginárias).', hora:'10:45', autor:'Prof. Carlos' },
+      { tipo:'aluno', txt:'Ah entendi! Mas isso cai na nossa prova ou só preciso saber que não tem solução real?', hora:'10:47', autor:'Ana Lima' }
+    ]},
+    bruno:   { nome: 'Bruno Melo',     ini: 'BM', sub: 'Matemática — Turma A · Raiz real vs complexa',      msgs: [
+      { tipo:'aluno', txt:'Qual a diferença entre raiz real e raiz complexa? Isso cai na prova?', hora:'10:20', autor:'Bruno Melo' }
+    ]},
+    diego:   { nome: 'Diego Ferreira', ini: 'DF', sub: 'Matemática — Turma A · Exercício 3 da lista',       msgs: [
+      { tipo:'aluno', txt:'No exercício 3 da lista, o resultado deu negativo mas a questão pede módulo. Ficou errado mesmo?', hora:'09:45', autor:'Diego Ferreira' }
+    ]},
+    clara:   { nome: 'Clara Silva',    ini: 'CS', sub: 'Física — Turma A · 2ª Lei de Newton com atrito',   msgs: [
+      { tipo:'aluno', txt:'Professor, posso usar a 2ª Lei de Newton para sistemas com atrito e aceleração variável?', hora:'09:00', autor:'Clara Silva' }
+    ]},
+    emilia:  { nome: 'Emília Obs.',    ini: 'EO', sub: 'Matemática — Turma A · Material extra',             msgs: [
+      { tipo:'aluno', txt:'Preciso de mais material sobre equações biquadradas. Tem alguma lista extra?', hora:'08:30', autor:'Emília Obs.' }
+    ]},
+    felipe:  { nome: 'Felipe C.',      ini: 'FC', sub: 'Matemática — Turma A · Raiz dupla',                 msgs: [
+      { tipo:'aluno', txt:'Como faço quando os dois valores de x são iguais? É raiz dupla?', hora:'07:50', autor:'Felipe C.' }
+    ]},
+    mariana: { nome: 'Mariana T.',     ini: 'MT', sub: 'Física — Turma A · Velocidade escalar MUV',         msgs: [
+      { tipo:'aluno', txt:'A fórmula da velocidade escalar também vale para MUV ou só para MU?', hora:'05:30', autor:'Mariana T.' }
+    ]}
+  };
+
+  let conversa_ativa = 'ana';
+
+  function selectDuvida(el, id) {
+    document.querySelectorAll('.duvida-card').forEach(d => d.classList.remove('selected'));
+    el.classList.add('selected');
+    const dot = el.querySelector('.dot-novo');
+    if (dot) dot.remove();
+    conversa_ativa = id;
+    carregarConversa(id);
+  }
+
+  function carregarConversa(id) {
+    const c = conversas[id];
+    document.getElementById('chat-avatar').textContent = c.ini;
+    document.getElementById('chat-nome').textContent   = c.nome;
+    document.getElementById('chat-sub').textContent    = c.sub;
+
+    const msgs = document.getElementById('chat-msgs');
+    msgs.innerHTML = '';
+    c.msgs.forEach(m => {
+      const div = document.createElement('div');
+      div.className = 'msg msg-' + m.tipo;
+      div.innerHTML = m.txt + '<div class="msg-meta">' + m.autor + ' &nbsp;·&nbsp; ' + m.hora + '</div>';
+      msgs.appendChild(div);
+    });
+    msgs.scrollTop = msgs.scrollHeight;
+  }
+
+  function enviarResposta() {
+    const input = document.getElementById('resp-input');
+    const text = input.value.trim();
+    if (!text) return;
+
+    const now = new Date();
+    const hora = now.getHours().toString().padStart(2,'0') + ':' + now.getMinutes().toString().padStart(2,'0');
+
+    conversas[conversa_ativa].msgs.push({ tipo:'prof', txt: text, hora, autor:'Prof. Carlos' });
+
+    const msgs = document.getElementById('chat-msgs');
+    const div = document.createElement('div');
+    div.className = 'msg msg-prof';
+    div.innerHTML = text + '<div class="msg-meta">Prof. Carlos &nbsp;·&nbsp; ' + hora + '</div>';
+    msgs.appendChild(div);
+    msgs.scrollTop = msgs.scrollHeight;
+
+    input.value = '';
+    input.style.height = 'auto';
+  }
+
+  function marcarResolvida() {
+    const cards = document.querySelectorAll('.duvida-card');
+    cards.forEach(card => {
+      if (card.classList.contains('selected')) {
+        card.style.opacity = '0.4';
+        card.style.pointerEvents = 'none';
+      }
+    });
+    document.getElementById('chat-sub').textContent += ' · ✔ Resolvida';
+  }
+</script>
+
+</body>
+</html>

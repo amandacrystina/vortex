@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --purple-deep:   #0f001f;
+  --purple-dark:   #1a0033;
+  --purple-mid:    #3d0080;
+  --purple-main:   #6a00ff;
+  --purple-light:  #9d4edd;
+  --pink-accent:   #f107a3;
+  --glass-bg:      rgba(255, 255, 255, 0.04);
+  --glass-border:  rgba(255, 255, 255, 0.09);
+  --text-main:     #f0e8ff;
+  --text-muted:    #9b8fac;
+  --success:       #00e5a0;
+  --warning:       #ffb347;
+  --danger:        #ff4f7b;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--purple-deep), var(--purple-dark));
+  color: var(--text-main);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ── NAVBAR ── */
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 48px;
+  background: linear-gradient(90deg, #0f001f, #1a0033);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid var(--purple-main);
+  box-shadow: 0 0 24px rgba(106, 0, 255, 0.2);
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 140px;
+  height: auto;
+}
+
+.btn-voltar {
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  transition: all 0.2s;
+}
+
+.btn-voltar:hover {
+  background: var(--purple-main);
+  border-color: var(--purple-light);
+  box-shadow: 0 0 12px rgba(106, 0, 255, 0.4);
+}
+
+/* ── LAYOUT CONTAINER ── */
+.main-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.page-header {
+  margin-bottom: 35px;
+}
+
+.page-header h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #fff, var(--pink-accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.page-header p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-top: 6px;
+}
+
+/* ── TABELAS GLASSMorphic ── */
+.table-wrapper {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.92rem;
+}
+
+.admin-table th {
+  background: rgba(106, 0, 255, 0.1);
+  padding: 16px 20px;
+  color: #fff;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.admin-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  color: var(--text-main);
+}
+
+.admin-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ── FORMULÁRIOS E INPUTS ── */
+.config-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(12px);
+  padding: 28px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.card-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group:last-child {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-control {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--glass-border);
+  padding: 12px 16px;
+  border-radius: 10px;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--purple-light);
+  box-shadow: 0 0 10px rgba(157, 78, 221, 0.25);
+}
+
+/* ── BOTÕES ── */
+.btn-save {
+  background: linear-gradient(90deg, var(--purple-main), var(--pink-accent));
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-save:hover {
+  opacity: 0.9;
+}
+
+/* RESPONSIVIDADE BASE */
+@media (max-width: 768px) {
+  .nav-bar { padding: 14px 24px; }
+  .admin-table { display: block; overflow-x: auto; }
+}

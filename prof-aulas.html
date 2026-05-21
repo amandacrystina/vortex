@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vortex — Administração de Aulas</title>
+  <link rel="icon" href="img/faviconroxo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="professor.css">
+</head>
+<body>
+
+<header class="nav-bar">
+  <img class="logo" src="img/LogoVortex.png" alt="Vortex">
+  <div class="user-info">
+    <img src="img/proficon.webp" alt="Professor">
+    <div>
+      <div class="name">Prof. Carlos</div>
+      <span class="badge-professor">Professor</span>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+    <h1>Administração de Aulas</h1>
+    <p>Gerencie, edite e publique suas aulas.</p>
+  </div>
+  <div class="stats-row">
+    <div class="stat-pill"><div class="num">12</div><div class="label">Aulas</div></div>
+    <div class="stat-pill"><div class="num">9</div><div class="label">Publicadas</div></div>
+    <div class="stat-pill"><div class="num">3</div><div class="label">Rascunhos</div></div>
+  </div>
+</div>
+
+<div class="tabs-wrapper">
+  <div class="tab-nav">
+    <a href="prof-aulas.html"   class="tab-btn active"><span class="icon">📚</span> Administração de Aulas</a>
+    <a href="prof-notas.html"   class="tab-btn"><span class="icon">📝</span> Lançar Notas</a>
+    <a href="prof-duvidas.html" class="tab-btn"><span class="icon">💬</span> Dúvidas dos Alunos <span class="badge-count">7</span></a>
+  </div>
+
+  <div class="page-content">
+    <div class="aulas-grid">
+
+      <!-- Lista de aulas -->
+      <div class="card">
+        <div class="card-title">Minhas Aulas — Matemática</div>
+
+        <div class="aula-item">
+          <div class="aula-num">01</div>
+          <div class="aula-info">
+            <h3>Introdução às Equações do 2º Grau</h3>
+            <div class="aula-tags">
+              <span class="tag tag-pub">Publicada</span>
+              <span class="tag tag-video">Vídeo</span>
+              <span class="tag tag-pdf">PDF</span>
+            </div>
+            <span>Duração: 42 min &nbsp;·&nbsp; 28 visualizações</span>
+          </div>
+          <div class="aula-actions">
+            <button class="btn btn-outline btn-sm">✏️ Editar</button>
+            <button class="btn btn-outline btn-sm">👁️</button>
+          </div>
+        </div>
+
+        <div class="aula-item">
+          <div class="aula-num">02</div>
+          <div class="aula-info">
+            <h3>Fórmula de Bhaskara — Passo a Passo</h3>
+            <div class="aula-tags">
+              <span class="tag tag-pub">Publicada</span>
+              <span class="tag tag-video">Vídeo</span>
+            </div>
+            <span>Duração: 38 min &nbsp;·&nbsp; 22 visualizações</span>
+          </div>
+          <div class="aula-actions">
+            <button class="btn btn-outline btn-sm">✏️ Editar</button>
+            <button class="btn btn-outline btn-sm">👁️</button>
+          </div>
+        </div>
+
+        <div class="aula-item">
+          <div class="aula-num">03</div>
+          <div class="aula-info">
+            <h3>Exercícios Resolvidos — Lista 1</h3>
+            <div class="aula-tags">
+              <span class="tag tag-draft">Rascunho</span>
+              <span class="tag tag-pdf">PDF</span>
+            </div>
+            <span>Pendente de publicação</span>
+          </div>
+          <div class="aula-actions">
+            <button class="btn btn-outline btn-sm">✏️ Editar</button>
+            <button class="btn btn-primary btn-sm">Publicar</button>
+          </div>
+        </div>
+
+        <div class="aula-item">
+          <div class="aula-num">04</div>
+          <div class="aula-info">
+            <h3>Problemas Contextualizados</h3>
+            <div class="aula-tags">
+              <span class="tag tag-pub">Publicada</span>
+              <span class="tag tag-video">Vídeo</span>
+            </div>
+            <span>Duração: 55 min &nbsp;·&nbsp; 19 visualizações</span>
+          </div>
+          <div class="aula-actions">
+            <button class="btn btn-outline btn-sm">✏️ Editar</button>
+            <button class="btn btn-outline btn-sm">👁️</button>
+          </div>
+        </div>
+
+        <div class="aula-item">
+          <div class="aula-num">05</div>
+          <div class="aula-info">
+            <h3>Revisão Geral — Prova 1</h3>
+            <div class="aula-tags">
+              <span class="tag tag-draft">Rascunho</span>
+              <span class="tag tag-video">Vídeo</span>
+            </div>
+            <span>Em edição</span>
+          </div>
+          <div class="aula-actions">
+            <button class="btn btn-outline btn-sm">✏️ Editar</button>
+            <button class="btn btn-primary btn-sm">Publicar</button>
+          </div>
+        </div>
+
+      </div><!-- /card lista -->
+
+      <!-- Formulário nova aula -->
+      <div class="card">
+        <div class="card-title">Nova Aula</div>
+        <div class="nova-aula-form">
+          <div class="form-group">
+            <label>TÍTULO DA AULA</label>
+            <input type="text" placeholder="Ex: Funções do 1º Grau">
+          </div>
+          <div class="form-group">
+            <label>DISCIPLINA</label>
+            <select>
+              <option>Matemática</option>
+              <option>Física</option>
+              <option>Química</option>
+              <option>Biologia</option>
+              <option>História</option>
+              <option>Geografia</option>
+              <option>Português</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>DESCRIÇÃO</label>
+            <textarea rows="3" placeholder="Descreva o conteúdo desta aula..."></textarea>
+          </div>
+          <div class="form-group">
+            <label>LINK DO VÍDEO (YouTube / Drive)</label>
+            <input type="url" placeholder="https://...">
+          </div>
+          <div class="form-group">
+            <label>MATERIAL DE APOIO</label>
+            <div class="upload-area" onclick="document.getElementById('file-input').click()">
+              <div class="upload-icon">📎</div>
+              <div>Arraste ou clique para enviar PDF / Slides</div>
+              <input type="file" id="file-input" hidden accept=".pdf,.pptx,.docx">
+            </div>
+          </div>
+          <div style="display:flex; gap:10px;">
+            <button class="btn btn-outline" style="flex:1">Salvar Rascunho</button>
+            <button class="btn btn-primary" style="flex:1">Publicar Aula</button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /aulas-grid -->
+  </div><!-- /page-content -->
+</div><!-- /tabs-wrapper -->
+
+</body>
+</html>

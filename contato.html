@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suporte e FAQ | Vortex</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="img/faviconroxo.png">
+    <link rel="stylesheet" href="home.css">
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: white;
+        }
+        .faq-card {
+            background: rgba(26, 0, 51, 0.5);
+            border: 1px solid rgba(123, 47, 247, 0.3);
+            transition: 0.3s;
+        }
+        .faq-card:hover {
+            border-color: #7b2ff7;
+            box-shadow: 0 0 20px rgba(123, 47, 247, 0.2);
+        }
+        .faq-link {
+            color: #bbb;
+            transition: 0.2s;
+            border-bottom: 1px solid transparent;
+        }
+        .faq-link:hover {
+            color: #f107a3;
+            border-bottom: 1px solid #f107a3;
+            padding-left: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header class="nav-bar">
+        <img class="logo" src="img/LogoVortex.png" alt="logo vortex">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="meuscursos.html">Meus cursos</a></li>
+                <li><a href="provas.html">Banco de provas</a></li>
+                <li><a href="plano.html">Meu plano</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="user-info">
+          <a href="#"><img src="img/icon.jpg" alt="Aluno"></a>
+          <span>Olá, Aluno</span>
+        </div>
+    </header>
+
+    <main class="py-12">
+        <div class="px-24 mb-10">
+            <h1 class="text-4xl font-bold bg-gradient-to-r from-white to-violet-500 bg-clip-text text-transparent">
+                Perguntas Frequentes
+            </h1>
+            <p class="text-gray-400 mt-2">Como podemos ajudar você hoje?</p>
+        </div>
+
+        <section class="container mx-auto px-4 grid gap-8 md:grid-cols-3">
+            
+            <div class="faq-card p-6 rounded-2xl">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-2 h-8 bg-violet-600 rounded-full"></div>
+                    <h2 class="text-2xl font-semibold text-white">Financeiro</h2>
+                </div>
+                <nav class="flex flex-col gap-4">
+                    <a href="#" class="faq-link">Problemas com Pagamento</a>
+                    <a href="#" class="faq-link">Pagamento atrasado</a>
+                    <a href="#" class="faq-link">Não entrega de Nota Fiscal</a>
+                </nav>
+            </div>
+
+            <div class="faq-card p-6 rounded-2xl">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-2 h-8 bg-violet-600 rounded-full"></div>
+                    <h2 class="text-2xl font-semibold text-white">Coordenação</h2>
+                </div>
+                <nav class="flex flex-col gap-4">
+                    <a href="#" class="faq-link">Critérios de Notas e Pesos</a> 
+                    <a href="#" class="faq-link">Apoio Pedagógico e Recuperação</a>
+                    <a href="#" class="faq-link">Datas de Avaliações e Conselhos</a>
+                </nav> 
+            </div>
+
+            <div class="faq-card p-6 rounded-2xl">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-2 h-8 bg-violet-600 rounded-full"></div>
+                    <h2 class="text-2xl font-semibold text-white">Geral</h2>
+                </div>
+                <nav class="flex flex-col gap-4">
+                    <a href="#" class="faq-link">O que acontece em caso de reprova?</a> 
+                    <a href="#" class="faq-link">Como acompanhar o desempenho diário?</a>
+                    <a href="#" class="faq-link">Preparação para o 'Próximo Passo'</a>
+                </nav>
+            </div> 
+
+        </section>
+
+        <div class="text-center mt-20">
+            <p class="text-gray-500">Ainda tem dúvidas?</p>
+            <a href="https://wa.me/seu-numero" class="inline-block mt-4 px-8 py-3 bg-violet-600 hover:bg-violet-700 text-white font-bold rounded-full transition shadow-lg shadow-violet-900/20">
+                Outras Dúvidas
+            </a>
+        </div>
+    </main>
+</body>
+</html>

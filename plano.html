@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Plano - Vortex</title>
+  <link rel="stylesheet" href="plano.css">
+  <link rel="icon" href="img/faviconroxo.png">
+</head>
+<body>
+    <header class="nav-bar">
+        <img class="logo" src="img/LogoVortex.png" alt="logo vortex">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="meuscursos.html">Meus cursos</a></li>
+                <li><a href="provas.html">Banco de provas</a></li>
+                <li><a href="plano.html">Meu plano</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="user-info">
+          <a href="#"><img src="img/icon.jpg" alt="Aluno"></a>
+          <span>Olá, Amanda</span>
+        </div>
+    </header>
+
+    <main class="container-plano">
+        <section class="plano-header">
+            <h1>Gerenciar Assinatura</h1>
+            <p>Confira os detalhes do seu acesso e histórico</p>
+        </section>
+
+        <div class="plano-grid">
+            <!-- Card do Plano Atual -->
+            <div class="card-info-plano">
+                <div class="badge-plano">PLANO PRO</div>
+                <h2>Vortex Academy Plus</h2>
+                <p class="preco">R$ 49,90<span>/mês</span></p>
+                <div class="divider"></div>
+                <ul class="lista-beneficios">
+                    <li>✅ Acesso a todos os cursos</li>
+                    <li>✅ Banco de provas ilimitado</li>
+                    <li>✅ Downloads de materiais PDF</li>
+                    <li>✅ Suporte prioritário</li>
+                </ul>
+                <button class="btn-cancelar">Cancelar Assinatura</button>
+            </div>
+
+            <!-- Card de Próximo Pagamento / Status -->
+            <div class="card-status">
+                <div class="status-item">
+                    <span>Status:</span>
+                    <span class="cor-sucesso">Ativo</span>
+                </div>
+                <div class="status-item">
+                    <span>Próxima renovação:</span>
+                    <span>15 de Junho, 2026</span>
+                </div>
+                <div class="status-item">
+                    <span>Método:</span>
+                    <span>Cartão Final **** 4242</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabela de Histórico -->
+        <section class="historico-faturamento">
+            <h3>Histórico de Cobrança</h3>
+            <table class="tabela-pagamentos">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Valor</th>
+                        <th>Status</th>
+                        <th>Recibo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>15/05/2026</td>
+                        <td>R$ 49,90</td>
+                        <td><span class="pago">Pago</span></td>
+                        <td><a href="#">Download</a></td>
+                    </tr>
+                    <tr>
+                        <td>15/04/2026</td>
+                        <td>R$ 49,90</td>
+                        <td><span class="pago">Pago</span></td>
+                        <td><a href="#">Download</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>

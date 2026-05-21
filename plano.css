@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0d0d0d, #1a0033);
+    color: white;
+}
+
+.nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: linear-gradient(90deg, #0f001f, #1a0033);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.3);
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-bar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-bar ul li a {
+    position: relative;
+    text-decoration: none;
+    padding: 10px 5px;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.nav-bar ul li a:hover {
+    color: #fff;
+}
+
+.nav-bar ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, #7b2ff7, #f107a3);
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+.nav-bar ul li a:hover::after {
+    width: 100%;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 30px;
+}
+
+.user-info img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #7b2ff7;
+    box-shadow: 0 0 10px rgba(123, 47, 247, 0.6);
+    transition: 0.3s;
+}
+
+.user-info img:hover {
+    transform: scale(1.1);
+}
+
+.user-info span {
+    color: white;
+    font-weight: 500;
+}
+
+/* Conteúdo */
+.container-plano {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.plano-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.plano-header h1 {
+    font-size: 2.2rem;
+    background: linear-gradient(90deg, #fff, #a29bfe);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.plano-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 30px;
+}
+
+/* Card do Plano */
+.card-info-plano {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(123, 47, 247, 0.3);
+}
+
+.badge-plano {
+    background: #7b2ff7;
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.preco {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.preco span {
+    font-size: 1rem;
+    color: #888;
+}
+
+.divider {
+    height: 1px;
+    background: #333;
+    margin: 20px 0;
+}
+
+.lista-beneficios {
+    list-style: none;
+}
+
+.lista-beneficios li {
+    margin-bottom: 12px;
+    color: #ccc;
+}
+
+.btn-cancelar {
+    margin-top: 20px;
+    background: transparent;
+    border: 1px solid #444;
+    color: #888;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-cancelar:hover {
+    border-color: #ff4757;
+    color: #ff4757;
+}
+
+/* Card de Status */
+.card-status {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.status-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.cor-sucesso {
+    color: #2ed573;
+    font-weight: bold;
+}
+
+.banner-upgrade {
+    background: linear-gradient(135deg, #7b2ff7, #f107a3);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 30px;
+}
+
+.banner-upgrade h3 { margin-bottom: 5px; }
+.banner-upgrade p { font-size: 0.85rem; margin-bottom: 15px; opacity: 0.9; }
+
+.btn-upgrade {
+    display: inline-block;
+    background: white;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Tabela */
+.historico-faturamento {
+    margin-top: 50px;
+}
+
+.historico-faturamento h3 {
+    margin-bottom: 20px;
+}
+
+.tabela-pagamentos {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(0,0,0,0.2);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.tabela-pagamentos th, .tabela-pagamentos td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #222;
+}
+
+.tabela-pagamentos th {
+    background: rgba(255,255,255,0.05);
+    color: #7b2ff7;
+}
+
+.pago {
+    background: rgba(46, 213, 115, 0.1);
+    color: #2ed573;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+}
+
+.tabela-pagamentos a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.tabela-pagamentos a:hover {
+    color: #fff;
+    text-decoration: underline;
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vortex — Dados Analíticos</title>
+  <link rel="icon" href="img/faviconroxo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin-internas.css">
+  <style>
+    .analytics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .progress-bar-container {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      height: 12px;
+      width: 100%;
+      margin-top: 8px;
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--purple-light), var(--pink-accent));
+      border-radius: 8px;
+    }
+    .flex-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header class="nav-bar">
+  <a href="admin.html" class="logo-link">
+    <img class="logo" src="img/LogoVortex.png" alt="Vortex" onerror="this.src='LogoVortex.png'">
+  </a>
+  <a href="admin.html" class="btn-voltar">← Voltar ao Painel</a>
+</header>
+
+<main class="main-container">
+  <div class="page-header">
+    <h1>Dados Analíticos & Engajamento</h1>
+    <p>Monitore o comportamento dos estudantes e os conteúdos mais quentes da plataforma.</p>
+  </div>
+
+  <div class="analytics-grid">
+    <div class="config-card">
+      <div class="card-title">🔥 Engajamento por Disciplina</div>
+      
+      <div class="form-group">
+        <label>Matemática (Prof. Carlos)</label>
+        <div class="progress-bar-container">
+          <div class="progress-fill" style="width: 88%;"></div>
+        </div>
+        <div class="flex-info"><span>88% de retenção</span><strong>14.2K Visualizações</strong></div>
+      </div>
+
+      <div class="form-group">
+        <label>Física</label>
+        <div class="progress-bar-container">
+          <div class="progress-fill" style="width: 62%;"></div>
+        </div>
+        <div class="flex-info"><span>62% de retenção</span><strong>9.8K Visualizações</strong></div>
+      </div>
+
+      <div class="form-group">
+        <label>Química</label>
+        <div class="progress-bar-container">
+          <div class="progress-fill" style="width: 45%;"></div>
+        </div>
+        <div class="flex-info"><span>45% de retenção</span><strong>6.1K Visualizações</strong></div>
+      </div>
+    </div>
+
+    <div class="config-card">
+      <div class="card-title">📈 Atividade do Banco de Provas</div>
+      <div class="form-group" style="border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 12px;">
+        <label>Simulados Iniciados Hoje</label>
+        <span style="font-size: 1.8rem; font-family:'Syne'; font-weight:700;">1.240</span>
+      </div>
+      <div class="form-group" style="border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 12px; margin-top: 12px;">
+        <label>Tempo Médio por Questão</label>
+        <span style="font-size: 1.8rem; font-family:'Syne'; font-weight:700; color:var(--purple-light);">3 min 12s</span>
+      </div>
+      <div class="form-group" style="margin-top: 12px;">
+        <label>Taxa de Acerto Geral (TRI)</label>
+        <span style="font-size: 1.8rem; font-family:'Syne'; font-weight:700; color:var(--success);">64.8%</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-header" style="margin-top: 40px; margin-bottom: 15px;">
+    <h2 style="font-family: 'Syne', sans-serif; font-size: 1.4rem;">Picos de Acessos Simulados (Últimas 24h)</h2>
+  </div>
+
+  <div class="table-wrapper">
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>Horário de Pico</th>
+          <th>Usuários Simultâneos</th>
+          <th>Carga do Servidor</th>
+          <th>Status Operacional</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>20:00 - 22:00 (Noite)</td>
+          <td>4.850 ativos</td>
+          <td>42% de CPU</td>
+          <td style="color: var(--success);">● Estável</td>
+        </tr>
+        <tr>
+          <td>14:00 - 16:00 (Tarde)</td>
+          <td>3.120 ativos</td>
+          <td>28% de CPU</td>
+          <td style="color: var(--success);">● Estável</td>
+        </tr>
+        <tr>
+          <td>08:00 - 10:00 (Manhã)</td>
+          <td>1.980 ativos</td>
+          <td>15% de CPU</td>
+          <td style="color: var(--success);">● Estável</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+
+</body>
+</html>

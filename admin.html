@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vortex — Painel do Administrador</title>
+  <link rel="icon" href="img/faviconroxo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --purple-deep:   #0f001f;
+      --purple-dark:   #1a0033;
+      --purple-main:   #6a00ff;
+      --purple-light:  #9d4edd;
+      --pink-accent:   #f107a3;
+      --glass-bg:      rgba(255, 255, 255, 0.04);
+      --glass-border:  rgba(255, 255, 255, 0.09);
+      --text-main:     #f0e8ff;
+      --text-muted:    #9b8fac;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--purple-deep), var(--purple-dark));
+      color: var(--text-main);
+      font-family: 'DM Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ── NAVBAR ── */
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 48px;
+      background: linear-gradient(90deg, #0f001f, #1a0033);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--purple-main);
+      box-shadow: 0 0 24px rgba(106, 0, 255, 0.2);
+    }
+
+    .logo {
+      width: 140px;
+      height: auto;
+    }
+
+    .user-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .user-info img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2px solid var(--pink-accent);
+      object-fit: cover;
+    }
+
+    .user-info .name {
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .badge-admin {
+      background: linear-gradient(90deg, var(--purple-main), var(--pink-accent));
+      font-size: 0.7rem;
+      font-weight: bold;
+      padding: 2px 8px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: inline-block;
+      margin-top: 2px;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 24px 20px 24px;
+    }
+
+    .hero-text h1 {
+        font-family: 'Syne', sans-serif;
+        font-size: 2.5rem;
+        font-weight: 800;
+        background: linear-gradient(90deg, #fff, var(--purple-light));
+        -webkit-background-clip: text;
+        background-clip: text; 
+        -webkit-text-fill-color: transparent;
+        color: transparent;
+    }   
+    
+    .hero-text p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      margin-top: 6px;
+    }
+
+    /* ── HUB CARDS GRID ── */
+    .main-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 24px 60px 24px;
+    }
+
+    .hub-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hub-card {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding: 28px;
+      border-radius: 16px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
+      text-decoration: none;
+      color: var(--text-main);
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+    }
+
+    .hub-card:hover {
+      border-color: rgba(241, 7, 163, 0.4);
+      background: rgba(106, 0, 255, 0.06);
+      transform: translateX(8px);
+      box-shadow: 0 0 35px rgba(106, 0, 255, 0.25);
+    }
+
+    .hub-icon {
+      font-size: 2.2rem;
+      min-width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(106, 0, 255, 0.15);
+      border-radius: 14px;
+      border: 1px solid rgba(106, 0, 255, 0.25);
+      transition: all 0.2s;
+    }
+
+    .hub-card:hover .hub-icon {
+      background: rgba(241, 7, 163, 0.2);
+      border-color: var(--pink-accent);
+    }
+
+    .hub-info {
+      flex: 1;
+    }
+
+    .hub-info h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: #fff;
+    }
+
+    .hub-info p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .hub-arrow {
+      font-size: 1.5rem;
+      color: var(--purple-light);
+      transition: transform 0.2s;
+    }
+
+    .hub-card:hover .hub-arrow {
+      transform: translateX(4px);
+      color: var(--pink-accent);
+    }
+
+    /* RESPONSIVIDADE */
+    @media (max-width: 768px) {
+      .nav-bar {
+        padding: 14px 24px;
+      }
+      .hub-card {
+        padding: 20px;
+        gap: 16px;
+      }
+      .hub-icon {
+        font-size: 1.8rem;
+        min-width: 50px;
+        height: 50px;
+      }
+      .hub-info h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="nav-bar">
+  <div class="logo-container">
+    <img class="logo" src="img/LogoVortex.png" alt="Vortex" onerror="this.src='LogoVortex.png'">
+  </div>
+  <div class="user-info">
+    <img src="img/adminicon.png" alt="Administrador" onerror="this.src='icon.jpg'">
+    <div>
+      <div class="name">Amanda</div>
+      <span class="badge-admin">Admin principal</span>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+    <h1>Painel de Controle Geral</h1>
+    <p>Gerencie a infraestrutura, monitore logs, faturamento corporativo e dados de engajamento.</p>
+  </div>
+</div>
+
+<main class="main-container">
+  <div class="hub-cards">
+
+    <a href="admin-config.html" class="hub-card">
+      <div class="hub-icon">⚙️</div>
+      <div class="hub-info">
+        <h2>Configurações Globais &amp; Logs</h2>
+        <p>Ajuste chaves de API, controle as permissões de novos cadastros e audite os logs de segurança em tempo real.</p>
+      </div>
+      <span class="hub-arrow">→</span>
+    </a>
+
+    <a href="admin-dashboards.html" class="hub-card">
+      <div class="hub-icon">📊</div>
+      <div class="hub-info">
+        <h2>Dados Analíticos do Sistema</h2>
+        <p>Veja estatísticas de acessos por disciplina, taxas de acerto nos simulados e volumetria de requisições de banco de dados.</p>
+      </div>
+      <span class="hub-arrow">→</span>
+    </a>
+
+    <a href="admin-financeiro.html" class="hub-card">
+      <div class="hub-icon">💳</div>
+      <div class="hub-info">
+        <h2>Planos Financeiros &amp; Faturamento</h2>
+        <p>Acompanhe a receita mensal, configure novos planos de assinatura ativos e audite o status de transações via Pix, Cartão e Boleto.</p>
+      </div>
+      <span class="hub-arrow">→</span>
+    </a>
+
+  </div>
+</main>
+
+</body>
+</html>

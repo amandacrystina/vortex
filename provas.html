@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banco de Provas - Vortex</title>
+  <link rel="stylesheet" href="provas.css">
+  <link rel="icon" href="img/faviconroxo.png">
+</head>
+<body>
+    <header class="nav-bar">
+        <img class="logo" src="img/LogoVortex.png" alt="logo vortex">
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="meuscursos.html">Meus cursos</a></li>
+                <li><a href="provas.html">Banco de provas</a></li>
+                <li><a href="plano.html">Meu plano</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="user-info">
+          <a href="#"><img src="img/icon.jpg" alt="Aluno"></a>
+          <span>Olá, Aluno</span>
+        </div>
+    </header>
+
+    <main class="container-provas">
+        <header class="header-pagina">
+            <h1>Banco de Provas</h1>
+            <p>Treine com exames reais e simulados exclusivos</p>
+        </header>
+
+        <!-- Filtros Rápidos -->
+        <div class="filtros">
+            <input type="text" placeholder="Pesquisar prova (Ex: ENEM 2025)..." class="search-bar">
+            <select class="filter-select">
+                <option value="">Matéria</option>
+                <option value="mat">Matemática</option>
+                <option value="fis">Física</option>
+            </select>
+        </div>
+
+        <!-- Lista de Provas -->
+        <section class="grid-provas">
+            <!-- Card de Prova 1 -->
+            <div class="prova-card">
+                <div class="prova-tag tag-facil">Fácil</div>
+                <div class="prova-icon">📄</div>
+                <div class="prova-detalhes">
+                    <h3>Simulado Integrado V1</h3>
+                    <p>45 Questões • 2h 30min</p>
+                    <div class="status-badge">Disponível</div>
+                </div>
+                <button class="btn-iniciar">Iniciar</button>
+            </div>
+
+            <!-- Card de Prova 2 -->
+            <div class="prova-card destaque">
+                <div class="prova-tag tag-dificil">Difícil</div>
+                <div class="prova-icon">🔥</div>
+                <div class="prova-detalhes">
+                    <h3>ENEM - 2025 (Oficial)</h3>
+                    <p>90 Questões • 5h 00min</p>
+                    <div class="status-badge">Novo</div>
+                </div>
+                <button class="btn-iniciar">Iniciar</button>
+            </div>
+
+            <!-- Card de Prova 3 -->
+            <div class="prova-card">
+                <div class="prova-tag tag-medio">Médio</div>
+                <div class="prova-icon">📊</div>
+                <div class="prova-detalhes">
+                    <h3>Desafio de Exatas</h3>
+                    <p>20 Questões • 1h 00min</p>
+                    <div class="status-badge">Concluído</div>
+                </div>
+                <button class="btn-iniciar">Revisar</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
